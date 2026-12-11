@@ -46,7 +46,7 @@ function cellColor(value) {
     return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
   });
   const luminance = 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
-  return `background:rgb(${rgb.join(",")});color:${luminance > .255 ? "#112c27" : "#fffdf4"}`;
+  return `background:rgb(${rgb.join(",")});color:${luminance > .179 ? "#000" : "#fff"}`;
 }
 
 function drawMatrix() {
