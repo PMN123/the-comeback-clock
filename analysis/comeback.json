@@ -1,0 +1,545 @@
+{
+  "games": 17558,
+  "seasons": [
+    2024,
+    2025,
+    2026
+  ],
+  "bands": [
+    "1–3",
+    "4–6",
+    "7–9",
+    "10–12",
+    "13–15",
+    "16+"
+  ],
+  "rows": [
+    {
+      "checkpoint": "Q1",
+      "band": "1–3",
+      "games": 4927,
+      "wins": 2049
+    },
+    {
+      "checkpoint": "Q1",
+      "band": "4–6",
+      "games": 4202,
+      "wins": 1218
+    },
+    {
+      "checkpoint": "Q1",
+      "band": "7–9",
+      "games": 3152,
+      "wins": 565
+    },
+    {
+      "checkpoint": "Q1",
+      "band": "10–12",
+      "games": 2024,
+      "wins": 225
+    },
+    {
+      "checkpoint": "Q1",
+      "band": "13–15",
+      "games": 1156,
+      "wins": 67
+    },
+    {
+      "checkpoint": "Q1",
+      "band": "16+",
+      "games": 1267,
+      "wins": 29
+    },
+    {
+      "checkpoint": "Half",
+      "band": "1–3",
+      "games": 3314,
+      "wins": 1425
+    },
+    {
+      "checkpoint": "Half",
+      "band": "4–6",
+      "games": 3051,
+      "wins": 772
+    },
+    {
+      "checkpoint": "Half",
+      "band": "7–9",
+      "games": 2599,
+      "wins": 468
+    },
+    {
+      "checkpoint": "Half",
+      "band": "10–12",
+      "games": 2126,
+      "wins": 221
+    },
+    {
+      "checkpoint": "Half",
+      "band": "13–15",
+      "games": 1716,
+      "wins": 77
+    },
+    {
+      "checkpoint": "Half",
+      "band": "16+",
+      "games": 4170,
+      "wins": 41
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "1–3",
+      "games": 2517,
+      "wins": 1002
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "4–6",
+      "games": 2439,
+      "wins": 604
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "7–9",
+      "games": 2194,
+      "wins": 275
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "10–12",
+      "games": 1949,
+      "wins": 101
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "13–15",
+      "games": 1640,
+      "wins": 30
+    },
+    {
+      "checkpoint": "Q3",
+      "band": "16+",
+      "games": 6365,
+      "wins": 10
+    }
+  ],
+  "seasonRows": {
+    "2024": [
+      {
+        "checkpoint": "Q1",
+        "band": "1–3",
+        "games": 1658,
+        "wins": 652
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "4–6",
+        "games": 1405,
+        "wins": 401
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "7–9",
+        "games": 1094,
+        "wins": 192
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "10–12",
+        "games": 665,
+        "wins": 72
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "13–15",
+        "games": 402,
+        "wins": 26
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "16+",
+        "games": 379,
+        "wins": 14
+      },
+      {
+        "checkpoint": "Half",
+        "band": "1–3",
+        "games": 1122,
+        "wins": 492
+      },
+      {
+        "checkpoint": "Half",
+        "band": "4–6",
+        "games": 1056,
+        "wins": 248
+      },
+      {
+        "checkpoint": "Half",
+        "band": "7–9",
+        "games": 894,
+        "wins": 171
+      },
+      {
+        "checkpoint": "Half",
+        "band": "10–12",
+        "games": 724,
+        "wins": 77
+      },
+      {
+        "checkpoint": "Half",
+        "band": "13–15",
+        "games": 593,
+        "wins": 30
+      },
+      {
+        "checkpoint": "Half",
+        "band": "16+",
+        "games": 1319,
+        "wins": 13
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "1–3",
+        "games": 865,
+        "wins": 353
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "4–6",
+        "games": 819,
+        "wins": 199
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "7–9",
+        "games": 719,
+        "wins": 89
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "10–12",
+        "games": 678,
+        "wins": 35
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "13–15",
+        "games": 582,
+        "wins": 10
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "16+",
+        "games": 2060,
+        "wins": 6
+      }
+    ],
+    "2025": [
+      {
+        "checkpoint": "Q1",
+        "band": "1–3",
+        "games": 1571,
+        "wins": 712
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "4–6",
+        "games": 1367,
+        "wins": 383
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "7–9",
+        "games": 1021,
+        "wins": 184
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "10–12",
+        "games": 640,
+        "wins": 82
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "13–15",
+        "games": 369,
+        "wins": 23
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "16+",
+        "games": 403,
+        "wins": 6
+      },
+      {
+        "checkpoint": "Half",
+        "band": "1–3",
+        "games": 1037,
+        "wins": 450
+      },
+      {
+        "checkpoint": "Half",
+        "band": "4–6",
+        "games": 969,
+        "wins": 259
+      },
+      {
+        "checkpoint": "Half",
+        "band": "7–9",
+        "games": 823,
+        "wins": 143
+      },
+      {
+        "checkpoint": "Half",
+        "band": "10–12",
+        "games": 716,
+        "wins": 86
+      },
+      {
+        "checkpoint": "Half",
+        "band": "13–15",
+        "games": 547,
+        "wins": 23
+      },
+      {
+        "checkpoint": "Half",
+        "band": "16+",
+        "games": 1357,
+        "wins": 17
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "1–3",
+        "games": 783,
+        "wins": 291
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "4–6",
+        "games": 787,
+        "wins": 215
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "7–9",
+        "games": 745,
+        "wins": 100
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "10–12",
+        "games": 584,
+        "wins": 35
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "13–15",
+        "games": 543,
+        "wins": 9
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "16+",
+        "games": 2062,
+        "wins": 3
+      }
+    ],
+    "2026": [
+      {
+        "checkpoint": "Q1",
+        "band": "1–3",
+        "games": 1698,
+        "wins": 685
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "4–6",
+        "games": 1430,
+        "wins": 434
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "7–9",
+        "games": 1037,
+        "wins": 189
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "10–12",
+        "games": 719,
+        "wins": 71
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "13–15",
+        "games": 385,
+        "wins": 18
+      },
+      {
+        "checkpoint": "Q1",
+        "band": "16+",
+        "games": 485,
+        "wins": 9
+      },
+      {
+        "checkpoint": "Half",
+        "band": "1–3",
+        "games": 1155,
+        "wins": 483
+      },
+      {
+        "checkpoint": "Half",
+        "band": "4–6",
+        "games": 1026,
+        "wins": 265
+      },
+      {
+        "checkpoint": "Half",
+        "band": "7–9",
+        "games": 882,
+        "wins": 154
+      },
+      {
+        "checkpoint": "Half",
+        "band": "10–12",
+        "games": 686,
+        "wins": 58
+      },
+      {
+        "checkpoint": "Half",
+        "band": "13–15",
+        "games": 576,
+        "wins": 24
+      },
+      {
+        "checkpoint": "Half",
+        "band": "16+",
+        "games": 1494,
+        "wins": 11
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "1–3",
+        "games": 869,
+        "wins": 358
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "4–6",
+        "games": 833,
+        "wins": 190
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "7–9",
+        "games": 730,
+        "wins": 86
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "10–12",
+        "games": 687,
+        "wins": 31
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "13–15",
+        "games": 515,
+        "wins": 11
+      },
+      {
+        "checkpoint": "Q3",
+        "band": "16+",
+        "games": 2243,
+        "wins": 1
+      }
+    ]
+  },
+  "tied": {
+    "Q1": 830,
+    "Half": 582,
+    "Q3": 454
+  },
+  "audit": {
+    "source": 17625,
+    "excluded_final_status": 67,
+    "excluded_incomplete_line": 0,
+    "excluded_inconsistent_score": 0,
+    "excluded_untied_overtime": 0,
+    "included": 17558,
+    "overtime": 714
+  },
+  "seasonAudit": {
+    "2024": {
+      "source": 5923,
+      "excluded_final_status": 25,
+      "excluded_incomplete_line": 0,
+      "excluded_inconsistent_score": 0,
+      "excluded_untied_overtime": 0,
+      "included": 5898,
+      "overtime": 234
+    },
+    "2025": {
+      "source": 5648,
+      "excluded_final_status": 17,
+      "excluded_incomplete_line": 0,
+      "excluded_inconsistent_score": 0,
+      "excluded_untied_overtime": 0,
+      "included": 5631,
+      "overtime": 223
+    },
+    "2026": {
+      "source": 6054,
+      "excluded_final_status": 25,
+      "excluded_incomplete_line": 0,
+      "excluded_inconsistent_score": 0,
+      "excluded_untied_overtime": 0,
+      "included": 6029,
+      "overtime": 257
+    }
+  },
+  "examples": [
+    {
+      "date": "2026-01-11",
+      "season": 2026,
+      "gameId": "401825269",
+      "winner": "Purdue Boilermakers",
+      "loser": "Washington Huskies",
+      "winnerScores": [
+        15,
+        30,
+        47,
+        63,
+        78
+      ],
+      "loserScores": [
+        24,
+        38,
+        52,
+        63,
+        72
+      ],
+      "purdueWon": true
+    },
+    {
+      "date": "2026-01-24",
+      "season": 2026,
+      "gameId": "401828076",
+      "winner": "Temple Owls",
+      "loser": "Charlotte 49ers",
+      "winnerScores": [
+        15,
+        32,
+        54,
+        83
+      ],
+      "loserScores": [
+        25,
+        47,
+        76,
+        82
+      ],
+      "purdueWon": false
+    }
+  ]
+}

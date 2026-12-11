@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec">
+  <meta name="description" content="Explore how often trailing teams came back to win in three seasons of NCAA women’s basketball.">
+  <title>The Comeback Clock | NCAA women’s basketball</title>
+  <meta property="og:title" content="The Comeback Clock">
+  <meta property="og:description" content="When does a lead become safe in women’s college basketball? Explore 17,558 games, then replay two remarkable comebacks.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pmn123.github.io/the-comeback-clock/assets/comeback-clock.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#odds">Skip to the comeback rates</a>
+<header class="mast wrap">
+  <div class="competition"><span class="ball" aria-hidden="true"></span><span>Boiler Up, Hammer Data</span></div>
+  <div class="event"><span>Purdue University</span><span class="bullet">/</span>Love Data Week 2027</div>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="intro">
+      <p class="kicker">NCAA women’s basketball <span>/</span> 17,558 games</p>
+      <h1>The comeback<br><em>clock.</em></h1>
+      <p class="deck" id="story-deck">Down 10–12 points at halftime, teams came back to win about one game in ten. With the same deficit a quarter later, about one in nineteen did.</p>
+      <p class="byline">Praniil Nagaraj <span>·</span> Purdue University</p>
+    </div>
+    <figure class="hero-board">
+      <div class="board-inner">
+        <figcaption>Teams trailing by <b>10–12 points</b></figcaption>
+        <div class="board-content" id="board-content">
+          <div class="board-item"><span class="board-label">End of Q1</span><span class="board-value">11.1<small>%</small></span></div>
+          <div class="board-item"><span class="board-label">Halftime</span><span class="board-value">10.4<small>%</small></span></div>
+          <div class="board-item"><span class="board-label">End of Q3</span><span class="board-value">5.2<small>%</small></span></div>
+        </div>
+        <p class="board-foot">Share that went on to win the game</p>
+      </div>
+      <div class="court-mark" aria-hidden="true"><i></i><b></b></div>
+    </figure>
+  </section>
+  <div class="rule wrap"></div>
+  <section id="odds" class="odds wrap" aria-labelledby="odds-title">
+    <div class="section-intro">
+      <div><p class="kicker"><span class="tick"></span> The odds</p><h2 id="odds-title">How big is the hole?</h2></div>
+      <p>Down just 1–3 points, teams still won about four games in ten at every break. Select a percentage to see the games behind it.</p>
+    </div>
+    <noscript><figure class="static-fallback"><img src="assets/comeback-clock.png" width="1200" height="630" alt="For teams down 10–12 points, the eventual win rate was 11.1% after the first quarter, 10.4% at halftime and 5.2% after the third quarter."><figcaption>Enable JavaScript to explore all 18 combinations of score and time, or <a href="https://github.com/PMN123/the-comeback-clock/tree/main/analysis">read the analysis and counts</a>.</figcaption></figure><style>.viz-layout,.numbers,.game-section,.methods{display:none}</style></noscript>
+    <div class="viz-layout">
+      <div class="matrix-panel">
+        <div class="matrix-heading"><h3>Trailing teams that won</h3><label hidden id="season-label">Season <select id="season"></select></label></div>
+        <div id="heatmap"></div>
+        <div class="gradient-key" aria-hidden="true"><span>Lower win rate</span><i></i><span>Higher</span></div>
+      </div>
+      <aside class="readout" id="readout" aria-live="polite" aria-atomic="true"></aside>
+    </div>
+    <details class="numbers"><summary>View exact counts for every cell</summary><div id="numbers-table"></div></details>
+  </section>
+  <section class="game-section" aria-labelledby="game-title">
+    <div class="wrap">
+      <div class="section-intro">
+        <div><p class="kicker"><span class="tick"></span> Play-by-play</p><h2 id="game-title">When the odds broke</h2></div>
+        <div id="game-intro"><div class="case-choices" aria-label="Choose a game"><button type="button" data-id="401828076" aria-pressed="true">Temple</button><button type="button" data-id="401825269" aria-pressed="false">Purdue</button></div></div>
+      </div>
+      <div class="game-content">
+        <div class="game-story" id="game-story"></div>
+        <figure class="game-figure"><figcaption id="lead-caption"></figcaption><div id="game-chart"></div><div id="game-control"></div><div id="game-table"></div></figure>
+      </div>
+    </div>
+  </section>
+  <section class="methods wrap" id="method" aria-labelledby="methods-title">
+    <p class="kicker"><span class="tick"></span> Method</p><h2 id="methods-title">What counted as a comeback?</h2>
+    <div class="notes" id="method-notes"></div>
+    <p class="source"><a href="https://uofi.app.box.com/s/vhbl9evt5aoqyiduq4pkgehm5on9cuaq">Official competition data and dictionary ↗</a> <a href="https://www.purdue.edu/idata/lovedata/">Purdue challenge ↗</a></p>
+  </section>
+</main>
+<footer class="wrap"><b>The Comeback Clock</b><span>Praniil Nagaraj · Purdue University</span></footer>
+
+</body>
+</html>
